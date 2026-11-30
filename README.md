@@ -52,6 +52,23 @@ Los receptores pueden registrarse desde el inicio de sesión. Los remitentes y r
 
 Esta separación se aplica únicamente en la interfaz: la API actual permite registrar cualquiera de los tres roles sin autenticación. Para hacerla efectiva como medida de seguridad, es necesario restringir el registro también en el backend.
 
+## Guía breve de uso
+
+Abre la [aplicación web](https://lupita-route.vercel.app) e inicia sesión con una cuenta del rol correspondiente. Los receptores pueden crear su cuenta desde la pantalla de inicio de sesión; los remitentes y repartidores pueden crear cuentas de su mismo rol desde su panel.
+
+### Remitente
+1. En **Cotizar envío**, captura el peso y la distancia para consultar el costo estimado.
+2. En **Crear envío**, escribe el correo del receptor y selecciona **Verificar receptor**. Completa las direcciones de origen y entrega, la descripción, el peso y la distancia; después selecciona **Crear envío**.
+3. Guarda el código de rastreo que aparece al crear el envío. En **Mis envíos** puedes consultar el envío y su estado.
+
+### Repartidor
+1. En **Envíos disponibles**, selecciona **Asignar a mí** para tomar un envío, o **Registrar recolección** y confirma solo cuando ya hayas recogido el paquete.
+2. Consulta tus envíos en **Mis entregas**. En **Actualizar estado**, selecciona una entrega, elige el nuevo estado y, si lo deseas, agrega un comentario antes de guardar.
+
+### Receptor
+1. En **Mis paquetes**, consulta los envíos dirigidos a tu cuenta.
+2. En **Rastrear paquete**, ingresa el código que te compartió el remitente y selecciona **Consultar** para ver el estado y el historial de movimientos.
+
 ## Ejecución Local
 
 ### Requisitos previos
