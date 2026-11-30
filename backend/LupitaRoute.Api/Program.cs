@@ -55,11 +55,12 @@ builder.Services.AddScoped<IEmailService, EmailService>();
 var app = builder.Build();
 
 // 5. Pipeline HTTP
-if (app.Environment.IsDevelopment())
-{
-    app.MapOpenApi();
-    app.MapScalarApiReference();
-}
+app.MapOpenApi();
+app.MapScalarApiReference();
+
+// Redirigir la raíz (/) hacia la interfaz de Scalar
+app.MapGet("/", () => Results.Redirect("/scalar/v1"))
+   .ExcludeFromDescription();
 
 app.UseHttpsRedirection();
 app.UseCors("PermitirFrontend");
